@@ -1,0 +1,33 @@
+# HackerRank 3rd Semester Portfolio
+
+## About
+This repository contains five HackerRank problem-solving solutions implemented using C++. It demonstrates basic programming concepts, arrays, strings, vectors, and problem-solving skills.
+
+## Problems Solved
+
+1. Diagonal Difference
+2. Dynamic Array
+3. Time Conversion
+4. Compare the Triplets
+5. Sparse Arrays
+
+## Time and Space Complexity
+
+| Problem | Time Complexity | Space Complexity |
+|---|---|---|
+| Diagonal Difference | O(n) | O(1) |
+| Dynamic Array | O(n + q) | O(n + q) |
+| Time Conversion | O(1) | O(1) |
+| Compare the Triplets | O(1) | O(1) |
+| Sparse Arrays | O(n + q) average | O(n) |
+
+## Technologies Used
+- C++
+- HackerRank
+- GitHub
+
+## HackerRank Profile
+Add your HackerRank profile link here.
+
+## Conclusion
+This portfolio helped me practise algorithmic problem-solving and understand the importance of time and space complexity.
